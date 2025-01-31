@@ -1,13 +1,12 @@
 # Contacts_Project
 
-
-Overview
+**Overview**
 - ContactsApp is a simple command-line application for managing contacts. It lets users add, view, remove, and update contact details, all stored - in a contacts.csv file. Any changes made to contacts are saved immediately, ensuring the data is always up to date.
 
 ____________________________________________________________________________________
 
 
-Installation & Setup
+**Installation & Setup**
 
 - Before running the application, make sure you have:
 -- Java Development Kit (JDK) 8 or later
