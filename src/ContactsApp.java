@@ -1,7 +1,5 @@
     import java.io.*;
-
     import java.util.Scanner;
-
     import java.util.List;
     import java.util.ArrayList;
     import java.util.Iterator;
@@ -16,12 +14,30 @@
      * The CSV file is being updated live when a contact is added, removed or updated.
      */
     public class ContactsApp{
-
+        
+        /**
+         * Scanner object for reading user input
+         */
         private static Scanner sc = new Scanner(System.in);
 
+        /**
+         * List used to store contacts to make it easier to manage.
+         */
         private static List<Person> contacts = new ArrayList<Person>();
 
 
+        /**
+         * Default constructor for the class
+         */
+        public ContactsApp(){
+            // Empty constructor
+        }
+
+        /**
+         * Main method for the ContactsApp
+         * 
+         * @param args command line arguments
+         */
         public static void main (String [] args) {
             readFile();
 
@@ -154,8 +170,8 @@
 
 
         /**
-        * Reads the contacts from the contacts list and prints them to the console.
-        */
+         * Reads the contacts from the contacts list and prints them to the console.
+         */
         private static void readContacts() {
             
             System.out.println("Contacts: \n");
@@ -178,8 +194,8 @@
 
 
         /**
-        * Removes a person from the contacts list by ID.
-        */
+         * Removes a person from the contacts list by ID.
+         */
         private static void removePerson() {
             System.out.println("Enter id of the person you want to remove: ");
             String id = sc.nextLine();
@@ -224,8 +240,8 @@
 
 
         /**
-        * Updates a person in the contacts list by ID.
-        */
+         * Updates a person in the contacts list by ID.
+         */
         private static void updatePerson(){
             
             System.out.println("Enter id of the person you want to update: ");
@@ -317,8 +333,6 @@
         public static void getProgressionInput(){
             
             System.out.println("Enter enter to continue.");
-
-
             sc.nextLine();
         }
     }

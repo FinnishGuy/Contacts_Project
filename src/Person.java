@@ -16,12 +16,12 @@ public class Person{
     /**
      * Constructor for the Person class
      * 
-     * @param id      - unique identifier for the person
-     * @param fName   - first name of the person
-     * @param lName   - last name of the person
-     * @param pNumber - phone number of the person
-     * @param address - address of the person
-     * @param eMail   - email of the person
+     * @param id unique identifier for the person
+     * @param fName first name of the person
+     * @param lName last name of the person
+     * @param pNumber phone number of the person
+     * @param address address of the person
+     * @param eMail email of the person
      */
     public Person(String id, String fName, String lName, String pNumber, String address, String eMail){
         this.id = id;
@@ -35,7 +35,7 @@ public class Person{
     /**
      * Constructor for the Person class
      * 
-     * @param csvInfo - csv string to create a person object
+     * @return csvInfo csv string to create a person object
      */
     public String getCsv(){
         return this.id + "," + this.fName + "," + this.lName + "," + this.pNumber + "," + this.address + "," + this.eMail;
