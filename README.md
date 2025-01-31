@@ -87,7 +87,7 @@ Enter your choice:
 
 
 ## Screen Cast
-#### [Screen cast of the project](https://studio.youtube.com/video/BQIUukjbihI)
+#### [Screen cast of the project](https://youtu.be/BQIUukjbihI)
 
 
 ## Author
