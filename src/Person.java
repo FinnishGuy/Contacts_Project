@@ -6,12 +6,12 @@ import java.util.List;
  * Person class to store contact information
  */
 public class Person{
-    String id = "";
-    String fName = "";
-    String lName = "";
-    String pNumber = "";
-    String address = "";
-    String eMail = "";
+    public String id = "";
+    public String fName = "";
+    public String lName = "";
+    public String pNumber = "";
+    public String address = "";
+    public String eMail = "";
     
     /**
      * Constructor for the Person class
